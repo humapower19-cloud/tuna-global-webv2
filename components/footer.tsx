@@ -2,13 +2,12 @@
 
 import { useMemo } from "react"
 import Link from "next/link"
-import { Globe, Linkedin, Twitter, Instagram } from "lucide-react"
+import { Globe, Linkedin, Instagram } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
 const socialLinks = [
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
-  { icon: Instagram, href: "#", label: "Instagram" }
+  { icon: Linkedin, href: "https://www.linkedin.com/company/tunaglobaltrade/?viewAsMember=true", label: "LinkedIn" },
+  { icon: Instagram, href: "https://www.instagram.com/tunaglobaltrade/", label: "Instagram" }
 ]
 
 export function Footer() {
