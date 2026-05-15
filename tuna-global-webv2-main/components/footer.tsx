@@ -87,7 +87,7 @@ export function Footer() {
 
           {/* Legal */}
           <div>
-            <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider">Legal</h4>
+            <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider text-blue-400">Legal</h4>
             <ul className="space-y-3">
               {footerLinks.legal.map((link, index) => (
                 <li key={index}>
